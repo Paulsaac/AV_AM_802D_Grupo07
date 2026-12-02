@@ -1,11 +1,12 @@
 # Estructura del repositorio de código
 
-Organización del repositorio privado `ace-plataforma` en `ac13f94`. Contiene el servidor, el panel de administración y el Player en un solo repositorio.
+Organización del repositorio privado `ace-plataforma` en `79e9c67`. Contiene el servidor, el panel de administración y el Player en un solo repositorio.
 
 ```
 ace-plataforma/
 ├── app/                 Servidor Laravel 13
 │   ├── Filament/        Panel de administración (Filament 5)
+│   │   ├── Actions/     Acciones compartidas del panel
 │   │   ├── Resources/   Locaciones, Pantallas, Contenidos, Playlists, Programaciones,
 │   │   │                Incidencias, Cambios locales y Usuarios
 │   │   ├── Pages/       Inicio y Monitoreo
@@ -19,7 +20,7 @@ ace-plataforma/
 │   ├── Realtime/        Avisos en tiempo real a pantallas y panel (Reverb)
 │   └── Observers/       Reacciones a cambios del dominio
 ├── database/
-│   ├── migrations/      23 migraciones que construyen el esquema
+│   ├── migrations/      25 migraciones que construyen el esquema
 │   ├── factories/       Datos de prueba generados
 │   └── seeders/
 ├── player/              Player de pantallas (Electron)
@@ -39,4 +40,4 @@ ace-plataforma/
 └── .github/workflows/   Integración continua
 ```
 
-En cifras: 119 archivos PHP en `app/`, 23 migraciones, 56 archivos de pruebas del servidor y 35 módulos del Player.
+En cifras: 125 archivos PHP en `app/`, 25 migraciones, 61 archivos de pruebas del servidor y 36 módulos del Player.

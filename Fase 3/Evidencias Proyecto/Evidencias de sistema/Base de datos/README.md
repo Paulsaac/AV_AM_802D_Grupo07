@@ -1,10 +1,10 @@
 # Base de datos
 
-Estructura real de la base de datos de ACE en el servidor de Azure, obtenida el 2026-11-28 con la versión `ac13f94` desplegada. No contiene datos.
+Estructura real de la base de datos de ACE en el servidor de Azure, obtenida el 2026-12-02 con la versión `79e9c67` desplegada. No contiene datos.
 
 - [`esquema-mariadb.sql`](esquema-mariadb.sql): tablas, columnas, índices y claves foráneas (MariaDB 11.4).
 - 23 tablas: 14 del dominio de ACE y 9 propias de Laravel (sesiones, caché, colas y tokens).
-- El esquema se construye con 23 migraciones versionadas. Ninguna tabla se crea a mano.
+- El esquema se construye con 25 migraciones versionadas. Ninguna tabla se crea a mano.
 
 ## Modelo entidad-relación
 
@@ -173,6 +173,7 @@ erDiagram
         timestamp updated_at
         timestamp last_login_at
         timestamp previous_login_at
+        timestamp publishing_guide_prompt_seen_at
     }
     locations ||--o{ local_changes : "location_id"
     users ||--o{ local_changes : "resolved_by"
@@ -225,3 +226,5 @@ El lote indica en qué despliegue se aplicó cada migración: el 1 es la instala
 | `2026_11_09_220000_add_screen_telemetry_and_incidents` | 1 |
 | `2026_11_19_100000_add_name_to_schedules_table` | 1 |
 | `2026_11_25_120000_create_screen_pairings_table` | 2 |
+| `2026_11_29_120000_add_lookup_indexes_to_local_changes_and_media` | 3 |
+| `2026_12_01_120000_add_publishing_guide_prompt_seen_at_to_users` | 4 |

@@ -1,9 +1,8 @@
 -- Estructura de la base de datos de ACE (MariaDB 11.4), sin datos.
--- Obtenida el 2026-11-28 del servidor en Azure, con la versión ac13f94 desplegada.
+-- Obtenida el 2026-12-02 del servidor en Azure, con la versión 79e9c67 desplegada.
 -- Comando: mariadb-dump --no-data --routines --triggers
 
 /*M!999999\- enable the sandbox mode */ 
-
 /*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
 /*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
 /*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
@@ -108,6 +107,7 @@ CREATE TABLE `local_changes` (
   KEY `local_changes_screen_id_foreign` (`screen_id`),
   KEY `local_changes_resolved_by_foreign` (`resolved_by`),
   KEY `local_changes_location_id_status_received_at_index` (`location_id`,`status`,`received_at`),
+  KEY `local_changes_entity_type_entity_id_status_index` (`entity_type`,`entity_id`,`status`),
   CONSTRAINT `local_changes_location_id_foreign` FOREIGN KEY (`location_id`) REFERENCES `locations` (`id`),
   CONSTRAINT `local_changes_resolved_by_foreign` FOREIGN KEY (`resolved_by`) REFERENCES `users` (`id`) ON DELETE SET NULL,
   CONSTRAINT `local_changes_screen_id_foreign` FOREIGN KEY (`screen_id`) REFERENCES `screens` (`id`)
@@ -160,6 +160,7 @@ CREATE TABLE `media` (
   PRIMARY KEY (`id`),
   UNIQUE KEY `media_location_id_checksum_unique` (`location_id`,`checksum`),
   KEY `media_uploaded_by_foreign` (`uploaded_by`),
+  KEY `media_path_index` (`path`),
   CONSTRAINT `media_location_id_foreign` FOREIGN KEY (`location_id`) REFERENCES `locations` (`id`),
   CONSTRAINT `media_uploaded_by_foreign` FOREIGN KEY (`uploaded_by`) REFERENCES `users` (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
@@ -415,12 +416,12 @@ CREATE TABLE `users` (
   `updated_at` timestamp NULL DEFAULT NULL,
   `last_login_at` timestamp NULL DEFAULT NULL,
   `previous_login_at` timestamp NULL DEFAULT NULL,
+  `publishing_guide_prompt_seen_at` timestamp NULL DEFAULT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `users_email_unique` (`email`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
-
 /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
 /*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
 /*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;

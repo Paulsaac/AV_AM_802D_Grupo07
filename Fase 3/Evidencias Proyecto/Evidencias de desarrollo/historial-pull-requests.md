@@ -1,16 +1,16 @@
 # Historial de pull requests
 
-El desarrollo de ACE se organizó en dos repositorios privados de GitHub. Los cambios llegan a la rama `main` mediante pull requests, en general asociadas a una tarea del plan de trabajo (T-xxx). Este historial se obtuvo con `gh pr list` el 2026-11-28.
+El desarrollo de ACE se organizó en dos repositorios privados de GitHub. Los cambios llegan a la rama `main` mediante pull requests, en general asociadas a una tarea del plan de trabajo (T-xxx). Este historial se obtuvo con `gh pr list` el 2026-12-02.
 
 | Repositorio | Contenido | Pull requests | Integradas | Período | Por integrante |
 | --- | --- | --- | --- | --- | --- |
-| `ace-plataforma` | Código: servidor, panel, Player y despliegue | 43 | 41 | 2026-09-29 a 2026-11-27 | Tomás Escalante: 35, Matías Salas: 5, Paulo Loyola: 3 |
-| `ACE` | Documentación: plan de trabajo, tareas, reportes de ejecución y revisión, y entregas | 55 | 50 | 2026-10-14 a 2026-11-28 | Tomás Escalante: 33, Matías Salas: 18, Paulo Loyola: 4 |
+| `ace-plataforma` | Código: servidor, panel, Player y despliegue | 56 | 54 | 2026-09-29 a 2026-12-02 | Tomás Escalante: 48, Matías Salas: 5, Paulo Loyola: 3 |
+| `ACE` | Documentación: plan de trabajo, tareas, reportes de ejecución y revisión, y entregas | 59 | 52 | 2026-10-14 a 2026-11-29 | Tomás Escalante: 37, Matías Salas: 18, Paulo Loyola: 4 |
 
 ## Cómo se trabajó
 
 - Cada tarea se ejecuta en una rama propia y llega a `main` por pull request. En `ace-plataforma`, salvo el commit inicial y un commit del 4 de octubre, todos los cambios llegaron a `main` por pull request.
-- En `ace-plataforma`, cada pull request ejecuta la integración continua «Pruebas y estilo»: la suite completa contra MariaDB, el estilo con Pint y las pruebas del Player y del panel. El CI se incorporó el 5 de octubre: las pull requests 1 a 4 son anteriores. Desde entonces, 38 pull requests tienen la verificación aprobada y una, la 7, se integró con el CI fallido. Ver [pruebas e integración continua](pruebas-e-integracion-continua.md).
+- En `ace-plataforma`, cada pull request ejecuta la integración continua «Pruebas y estilo»: la suite completa contra MariaDB, el estilo con Pint y las pruebas del Player y del panel. El CI se incorporó el 5 de octubre: las pull requests 1 a 4 son anteriores. Desde entonces, 51 pull requests tienen la verificación aprobada y una, la 7, se integró con el CI fallido. Ver [pruebas e integración continua](pruebas-e-integracion-continua.md).
 - GitGuardian revisa en cada pull request que no se suban secretos.
 - La revisión de cada cambio y sus decisiones se registran en un reporte (R-xxx) del repositorio `ACE`, enlazado a la tarea.
 
@@ -61,6 +61,19 @@ El desarrollo de ACE se organizó en dos repositorios privados de GitHub. Los ca
 | 52 | 2026-11-27 | 2026-11-27 | Tomás Escalante | fix: cerrar las incidencias de reproducción según su origen (T-099) | aprobado |
 | 53 | 2026-11-27 | 2026-11-27 | Tomás Escalante | feat: muro de pantallas con vista previa (T-100) y cierre de incidencias al deshabilitar (T-101) | aprobado |
 | 54 | 2026-11-27 | 2026-11-28 | Tomás Escalante | feat: separar Pantallas y Monitoreo por la pregunta que responde cada una (T-102) | aprobado |
+| 55 | 2026-11-28 | 2026-11-28 | Tomás Escalante | fix: ajustar la vista previa de contenidos y permitir adelantar el video (T-106) | aprobado |
+| 56 | 2026-11-28 | 2026-11-28 | Tomás Escalante | fix: mostrar una miniatura representativa de los videos en Contenidos (T-106) | aprobado |
+| 57 | 2026-11-28 | 2026-11-28 | Tomás Escalante | style: redondear las miniaturas de Contenidos (T-106) | aprobado |
+| 58 | 2026-11-29 | 2026-11-29 | Tomás Escalante | fix(security): harden the server and the Player before the defense (T-107) | aprobado |
+| 59 | 2026-11-29 | 2026-11-29 | Tomás Escalante | T-108: miniaturas fijas, tarjetas de Pantallas en vivo y carga del panel | aprobado |
+| 60 | 2026-11-29 | 2026-11-29 | Tomás Escalante | fix: la vista previa de pantallas deja de trabar el panel al cerrarse | aprobado |
+| 61 | 2026-11-30 | 2026-12-01 | Tomás Escalante | fix: correcciones de la revisión externa de T-108 | aprobado |
+| 62 | 2026-11-30 | 2026-11-30 | Tomás Escalante | fix(panel): revisión de CSS antes de la defensa | aprobado |
+| 63 | 2026-11-30 | 2026-11-30 | Tomás Escalante | refactor(panel): orden del CSS y limpieza después de la defensa | aprobado |
+| 65 | 2026-11-30 | 2026-11-30 | Tomás Escalante | fix(pantallas): sacar el scroll extra de la vista previa | aprobado |
+| 67 | 2026-11-30 | 2026-12-01 | Tomás Escalante | fix(panel-local): conservar borradores al recuperar la conexión | aprobado |
+| 69 | 2026-12-01 | 2026-12-01 | Tomás Escalante | feat(panel-local): preparar la versión de prueba para el equipo | aprobado |
+| 71 | 2026-12-02 | 2026-12-02 | Tomás Escalante | feat(panel): guiar el primer uso y unificar acciones principales | aprobado |
 
 ## `ACE`
 
@@ -121,3 +134,7 @@ El desarrollo de ACE se organizó en dos repositorios privados de GitHub. Los ca
 | 65 | 2026-11-28 | 2026-11-28 | Tomás Escalante | docs(t-102): cerrar T-102 tras integrar la PR #54 |
 | 66 | 2026-11-28 | 2026-11-28 | Tomás Escalante | docs(t-102): registrar el despliegue en Azure y crear T-103 |
 | 67 | 2026-11-28 | 2026-11-28 | Tomás Escalante | docs(t-082): integrar el informe, el manual y las evidencias de Paulo |
+| 68 | 2026-11-28 | abierta | Tomás Escalante | docs(t-105): actualizar el manual de usuario al panel en Azure |
+| 69 | 2026-11-28 | 2026-11-28 | Tomás Escalante | docs(t-106): ajustar la vista previa y las miniaturas de contenidos |
+| 70 | 2026-11-29 | 2026-11-29 | Tomás Escalante | T-107: endurecer la seguridad del servidor y del Player |
+| 71 | 2026-11-29 | abierta | Tomás Escalante | T-108: optimizar miniaturas, muro de Pantallas y carga del panel |
