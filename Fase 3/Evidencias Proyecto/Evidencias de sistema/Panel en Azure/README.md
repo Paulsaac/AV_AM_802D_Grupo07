@@ -1,14 +1,15 @@
 # Panel de ACE en Azure
 
-Capturas del panel web de ACE en funcionamiento, tomadas el 2026-11-28 sobre la versión `ac13f94` desplegada en Azure, con la cuenta administradora. Durante las capturas, la pantalla `PantallaLokiTEST` estaba conectada a un Player real y reproducía una programación vigente.
+Capturas del panel web de ACE en funcionamiento, tomadas el 2026-12-02 sobre la versión `79e9c67` desplegada en Azure, con la cuenta administradora. Durante las capturas, la pantalla `PantallaLokiTEST` estaba conectada a un Player real y reproducía una programación vigente.
 
-Los datos son de prueba: una locación (`LocacionTEST`), un sector (`SectorTEST`), tres pantallas, dos playlists y dos programaciones. Las capturas no muestran contraseñas, tokens ni claves. Para tomarlas no se modificó ningún dato.
+Los datos son de prueba: dos locaciones (`LocacionTEST` y `Santiago`), cuatro pantallas, tres playlists y tres programaciones. Las capturas no muestran contraseñas, tokens ni claves. Solo se modificó un dato para tomarlas: la hora de inicio de `Programacion TEST 1` se adelantó de 10:00 a 09:00 para que la pantalla reprodujera durante las capturas, y después se devolvió a 10:00. Por eso la vista previa muestra el horario de 9:00 a 22:00.
 
 ## Inicio y locaciones
 
 | Captura | Qué muestra |
 | --- | --- |
-| [01-inicio.jpg](01-inicio.jpg) | Inicio: usuario y rol, pantallas conectadas y desconectadas, programaciones en vigencia, contenidos y playlists. |
+| [01-inicio.jpg](01-inicio.jpg) | Inicio: usuario y rol, acceso a la guía «Cómo funciona ACE» y pantallas conectadas y desconectadas. |
+| [01b-inicio-indicadores.jpg](01b-inicio-indicadores.jpg) | Indicadores del inicio: programaciones en vigencia, contenidos subidos y playlists configuradas. |
 | [02-locaciones.jpg](02-locaciones.jpg) | Listado de locaciones. |
 | [02b-editar-locacion.jpg](02b-editar-locacion.jpg) | Edición de una locación, con sus sectores y la definición de la clave para operar sin conexión. |
 
@@ -28,7 +29,7 @@ Los datos son de prueba: una locación (`LocacionTEST`), un sector (`SectorTEST`
 | [04-contenidos.jpg](04-contenidos.jpg) | Biblioteca de contenidos con tipo, duración y dimensiones. |
 | [04a-agregar-contenidos.jpg](04a-agregar-contenidos.jpg) | Carga de uno o varios archivos en la biblioteca de una locación. |
 | [04b-contenidos-seleccion.jpg](04b-contenidos-seleccion.jpg) | Selección de contenidos para eliminarlos. |
-| [04c-vista-previa-contenido.jpg](04c-vista-previa-contenido.jpg) | Vista previa de un contenido. |
+| [04c-vista-previa-contenido.jpg](04c-vista-previa-contenido.jpg) | Vista previa de una imagen de la biblioteca. |
 | [06-playlists.jpg](06-playlists.jpg) | Listado de playlists con cantidad de contenidos y programaciones. |
 | [07-editor-playlist.jpg](07-editor-playlist.jpg) | Edición de una playlist. |
 | [07a-contenido-playlist.jpg](07a-contenido-playlist.jpg) | Secuencia de contenidos con la duración de cada uno. |
@@ -38,7 +39,7 @@ Los datos son de prueba: una locación (`LocacionTEST`), un sector (`SectorTEST`
 
 | Captura | Qué muestra |
 | --- | --- |
-| [08-programaciones.jpg](08-programaciones.jpg) | Listado de programaciones: una pausada y una habilitada, ambas en vigencia. |
+| [08-programaciones.jpg](08-programaciones.jpg) | Listado de programaciones con destino, fechas, horario y estado: habilitadas en vigencia y una pausada ya vencida. |
 | [09a-destino-programacion.jpg](09a-destino-programacion.jpg) | Playlist y destino de una programación. |
 | [09b-horario-programacion.jpg](09b-horario-programacion.jpg) | Fechas, horario, días y estado de una programación. |
 
@@ -49,8 +50,8 @@ Los datos son de prueba: una locación (`LocacionTEST`), un sector (`SectorTEST`
 | [10-monitoreo.jpg](10-monitoreo.jpg) | Resumen de pantallas conectadas y desconectadas. |
 | [10b-tarjetas-monitoreo.jpg](10b-tarjetas-monitoreo.jpg) | Estado de cada pantalla: conexión, sincronización, reproducción y almacenamiento informados por el Player. |
 | [11-cambios-locales.jpg](11-cambios-locales.jpg) | Cambios hechos en un Player sin conexión que esperan revisión; sin pendientes en ese momento. |
-| [12a-tabla-incidencias.jpg](12a-tabla-incidencias.jpg) | Incidencias detectadas automáticamente: desconexión y errores de reproducción. |
-| [12b-filtros-incidencias.jpg](12b-filtros-incidencias.jpg) | Filtros de incidencias por tipo, pantalla e historial. |
+| [12a-tabla-incidencias.jpg](12a-tabla-incidencias.jpg) | Incidencias abiertas detectadas automáticamente: en ese momento, dos pantallas desconectadas. |
+| [12b-filtros-incidencias.jpg](12b-filtros-incidencias.jpg) | Filtros de incidencias por tipo y pantalla, con la opción de mostrar también las resueltas. |
 
 ## Usuarios
 

@@ -9,4 +9,4 @@ Evidencias del desarrollo y del funcionamiento de ACE al cierre del proyecto. El
 | [Evidencias de desarrollo](Evidencias%20de%20desarrollo) | Historial de pull requests de ambos repositorios y resultados de las pruebas y de la integración continua |
 | [Evidencias de documentación](Evidencias%20de%20documentación) | Estructura del repositorio de código y arquitectura de despliegue en Azure |
 
-Versión de referencia: `79e9c67`, integrada en `main` y desplegada en Azure, verificada el 2026-12-02. Las capturas del panel se tomaron el 2026-11-28 sobre la versión `ac13f94`.
+Versión de referencia: `79e9c67`, integrada en `main` y desplegada en Azure, verificada el 2026-12-02. Las capturas del panel se tomaron ese mismo día sobre esa versión.
